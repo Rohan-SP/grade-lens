@@ -28,3 +28,5 @@ print(f"warm score: {score:.3f}")
 
 score = cosine_similarity(embed(rubric_two), embed(test)).item()
 print(f"cool score: {score:.3f}")
+
+
